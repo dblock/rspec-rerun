@@ -2,6 +2,8 @@
 
 ## 1.2.1 (Next)
 
+* [#60](https://github.com/dblock/rspec-rerun/pull/60): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#60](https://github.com/dblock/rspec-rerun/pull/60): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ## 1.2.0 (2026/11/25)
