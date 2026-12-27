@@ -3,6 +3,7 @@ cd
 Changelog
 CHANGELOG
 dblock
+Dependabot
 dev
 Doubrovkine
 ENOENT
@@ -36,6 +37,7 @@ RSpecRerunRelease
 rubocop
 RuboCop
 RubyGems
+SHAs
 SimpleCov
 sublicense
 thekendalmiller
